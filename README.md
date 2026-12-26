@@ -9,13 +9,13 @@
 
 This project is currently under development and focuses on building a Breast Cancer Classification model using an **Artificial Neural Network (ANN)**.
 
-The project uses the Breast Cancer Wisconsin dataset available through Scikit-learn to classify breast cancer cases into two categories: **Malignant (cancerous)** and **Benign (non-cancerous)**.
+The project uses the Breast Cancer Wisconsin Diagnostic dataset available through Scikit-learn to classify breast cancer cases into two categories: **Malignant (cancerous)** and **Benign (non-cancerous)**.
 
 The development process involves dataset exploration, data preprocessing, feature scaling, ANN architecture development, model training, performance evaluation, and visualization.
 
 Each stage is being implemented and tested progressively to gain practical experience with Artificial Neural Networks and the machine learning workflow.
 
-<badge color="info">Project Status: Ongoing 🚧</badge>
+**Project Status: Ongoing 🚧**
 
 ## 🎯 Project Objectives
 
@@ -32,18 +32,24 @@ Each stage is being implemented and tested progressively to gain practical exper
 
 Breast cancer classification involves distinguishing between benign and malignant cases.
 
-### Benign vs Malignant Cell Comparison
+### Breast Cancer Cell Images
 
 <p align="center">
-  <img src="./cells.png" width="30%">
-  <img src="./cells%20(1).png" width="30%">
-  <img src="./cells%20(2).png" width="30%">
+  <img src="./cells.png/Screenshot%202026-12-26%20160551.png" width="85%" alt="Breast cancer cell screenshot 1">
 </p>
 
-- **Benign:** Non-cancerous growth. Cells generally appear more organized.
-- **Malignant:** Cancerous growth. Cells may show irregular shapes and abnormal growth patterns.
+<p align="center">
+  <img src="./cells.png/Screenshot%202026-12-26%20160605.png" width="85%" alt="Breast cancer cell screenshot 2">
+</p>
 
-*The image is for educational illustration only and is not a diagnostic guide.*
+<p align="center">
+  <img src="./cells.png/Screenshot%202026-12-26%20160620.png" width="85%" alt="Breast cancer cell screenshot 3">
+</p>
+
+*These images are included for educational purposes to illustrate breast cell characteristics. They are not a diagnostic guide.*
+
+- **Benign:** Non-cancerous growth.
+- **Malignant:** Cancerous growth.
 
 ## 📊 Dataset Information
 
@@ -94,4 +100,50 @@ Each characteristic includes measurements such as mean, standard error, and wors
 
 | Technology | Purpose |
 |---|---|
-| Python
+| Python | Programming language |
+| NumPy | Numerical operations |
+| Pandas | Data exploration and handling |
+| TensorFlow / Keras | ANN development and training |
+| Scikit-learn | Dataset loading, preprocessing and evaluation |
+| Matplotlib | Data visualization |
+
+## 🔄 Planned Project Workflow
+
+The following workflow represents the stages planned for this project.
+
+```mermaid
+flowchart TD
+    A["Dataset Loading"] --> B["Data Exploration"]
+    B --> C["Feature and Label Separation"]
+    C --> D["Train-Test Split (80:20)"]
+    D --> E["Feature Scaling"]
+    E --> F["ANN Model Development"]
+    F --> G["Model Training"]
+    G --> H["Model Evaluation"]
+    H --> I["Performance Visualization"]
+```
+
+## 🧠 Planned ANN Architecture
+
+The proposed Artificial Neural Network consists of an input layer, two hidden layers, and one output layer.
+
+```mermaid
+flowchart TD
+    A["Input Layer<br/>30 Features"] --> B["Hidden Layer 1<br/>16 Neurons · ReLU"]
+    B --> C["Hidden Layer 2<br/>8 Neurons · ReLU"]
+    C --> D["Output Layer<br/>1 Neuron · Sigmoid"]
+    D --> E["Prediction<br/>0 = Malignant<br/>1 = Benign"]
+```
+
+### Planned Model Configuration
+
+| Component | Configuration |
+|---|---|
+| Input Layer | 30 features |
+| Hidden Layer 1 | 16 neurons, ReLU |
+| Hidden Layer 2 | 8 neurons, ReLU |
+| Output Layer | 1 neuron, Sigmoid |
+| Optimizer | Adam |
+| Loss Function | Binary Crossentropy |
+| Evaluation Metric | Accuracy |
+| Epochs |
