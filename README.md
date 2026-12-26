@@ -34,7 +34,11 @@ Breast cancer classification involves distinguishing between benign and malignan
 
 ### Benign vs Malignant Cell Comparison
 
-![Breast Cancer Cells](./docs/cells.png)
+<p align="center">
+  <img src="./cells.png" width="30%">
+  <img src="./cells%20(1).png" width="30%">
+  <img src="./cells%20(2).png" width="30%">
+</p>
 
 - **Benign:** Non-cancerous growth. Cells generally appear more organized.
 - **Malignant:** Cancerous growth. Cells may show irregular shapes and abnormal growth patterns.
